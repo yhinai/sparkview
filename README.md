@@ -18,7 +18,6 @@ Operator-grade GPU monitor for NVIDIA GPUs with GB10 / DGX Spark–aware unified
 - Anomaly auto-logger — automatically logs to `~/sparkview_logs/` when issues are detected
 - Clean exit on Ctrl+C
 
-> **Note:** This tool is not fully validated on GB10 / DGX Spark hardware. If you run it on Spark, please open an issue with your results.
 >
 > Community discussion and field results: https://forums.developer.nvidia.com/t/sparkview-gpu-monitor-tool-with-gb10-aware-unified-memory-handling/366877
 
